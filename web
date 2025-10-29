@@ -1,0 +1,24 @@
+CDN - content delivery network 
+caching content on servers located closer to end user instead of from origin server
+latency - delay between user action and response from server(100ms)
+bandwidth - max amount of data transfer over a network(btw website and visitors)
+Monthly Bandwidth=Average Page Size(MB)×Monthly Visitors×Average Page Views per Visitor
+---------------------------------------------------------------------------------------------------
+web request lifecycle 
+
+DNS Lookup → Find server IP
+
+TCP Handshake → Establish connection
+
+TLS Negotiation → Secure the connection
+
+Server Processing → Generate the response
+
+Network Transmission → Deliver the response to the user
+---------------------------------------------------------------------------------------------------
+
+Time to First Byte(ttfb<500ms)
+time elapsed from user browser request to receiving the first byte from the server
+
+http request time + server process time + http response time
+
